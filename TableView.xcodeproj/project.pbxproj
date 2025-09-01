@@ -13,6 +13,7 @@
 		335C6056293FBFC70032BF71 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 335C6054293FBFC70032BF71 /* Main.storyboard */; };
 		335C6058293FBFC80032BF71 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 335C6057293FBFC80032BF71 /* Assets.xcassets */; };
 		335C605B293FBFC80032BF71 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 335C6059293FBFC80032BF71 /* LaunchScreen.storyboard */; };
+		335C60632940CA990032BF71 /* DetailsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 335C60622940CA990032BF71 /* DetailsVC.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +25,7 @@
 		335C6057293FBFC80032BF71 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		335C605A293FBFC80032BF71 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		335C605C293FBFC80032BF71 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		335C60622940CA990032BF71 /* DetailsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailsVC.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -59,6 +61,7 @@
 				335C604E293FBFC70032BF71 /* AppDelegate.swift */,
 				335C6050293FBFC70032BF71 /* SceneDelegate.swift */,
 				335C6052293FBFC70032BF71 /* ViewController.swift */,
+				335C60622940CA990032BF71 /* DetailsVC.swift */,
 				335C6054293FBFC70032BF71 /* Main.storyboard */,
 				335C6057293FBFC80032BF71 /* Assets.xcassets */,
 				335C6059293FBFC80032BF71 /* LaunchScreen.storyboard */,
@@ -139,6 +142,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				335C6053293FBFC70032BF71 /* ViewController.swift in Sources */,
+				335C60632940CA990032BF71 /* DetailsVC.swift in Sources */,
 				335C604F293FBFC70032BF71 /* AppDelegate.swift in Sources */,
 				335C6051293FBFC70032BF71 /* SceneDelegate.swift in Sources */,
 			);
